@@ -12,7 +12,7 @@
 
   <meta name="author" content="BuenAndar.uy">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#c8f000">
+  <meta name="theme-color" content="#c8102e">
 
   <link rel="canonical" href="https://buenandar.uy">
 
@@ -25,7 +25,9 @@
 
   <meta property="og:site_name" content="BuenAndar.uy">
 
-  <link rel="stylesheet" href="style.css?v=20261117a">
+  <link rel="stylesheet" href="style.css?v=20261206x">
+  <link rel="stylesheet" href="christmas.css?v=20261206x">
+  <script>try{if(sessionStorage.getItem('ba_xmas_intro'))document.documentElement.classList.add('xmas-intro-seen');}catch(e){}</script>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -46,6 +48,17 @@
   <!-- End Meta Pixel Code -->
 </head>
 <body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       INTRO NAVIDEÑA (letras cayendo) — christmas.js
+  ══════════════════════════════════════════════════════════ -->
+  <div id="xmasIntro" role="dialog" aria-label="Aprovechá el último stock del año">
+    <canvas></canvas>
+    <div class="xmas-intro-tree">🎄</div>
+    <h2 class="xmas-intro-title" data-colors=",,red,gold,gold,,gold">Aprovechá el último stock del año</h2>
+    <div class="xmas-intro-sub">¡Feliz Navidad! · BuenAndar.uy</div>
+    <span class="xmas-intro-skip">Tocá para entrar</span>
+  </div>
 
   <!-- ══════════════════════════════════════════════════════════
        HEADER
@@ -109,7 +122,7 @@
       <a href="#lentes" class="quick-cat"><span>🕶️</span>Lentes</a>
       <a href="#ropa" class="quick-cat"><span>👕</span>Ropa</a>
       <a href="#products" class="quick-cat"><span>📦</span>Por encargue</a>
-      <button type="button" class="quick-cat quick-cat--gift" onclick="BA_COUPON.open('chips')"><span>🎁</span>$300 de regalo</button>
+      <button type="button" class="quick-cat quick-cat--gift" onclick="BA_COUPON.open('chips')"><span>🎅</span>$300 de regalo</button>
     </div>
   </nav>
 
@@ -160,7 +173,7 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
 
     <!-- Tagline debajo del carrusel -->
     <div class="hero-tagline">
-      <span>Importamos los últimos modelos a la moda</span>
+      <span>🎄 Aprovechá el último stock del año · Regalá BuenAndar esta Navidad 🎁</span>
     </div>
   </section>
 
@@ -657,7 +670,7 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
         </nav>
       </div>
       <div class="footer-bottom">
-        <span class="footer-copy">© 2026 BuenAndar.uy · Todos los derechos reservados</span>
+        <span class="footer-copy">🎄 Felices fiestas · © 2026 BuenAndar.uy · Todos los derechos reservados</span>
         <div class="footer-pills">
           <span class="footer-pill">Envíos UY</span>
           <span class="footer-pill">Stock & Encargue</span>
@@ -689,11 +702,12 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
   <!-- ══════════════════════════════════════════════════════════
        SCRIPTS
   ══════════════════════════════════════════════════════════ -->
-  <script src="products.js?v=20261117a"></script>
-  <script src="cart.js?v=20261117a"></script>
-  <script src="script.js?v=20261117a"></script>
-  <script src="coupon.js?v=20261117a"></script>
+  <script src="products.js?v=20261206x"></script>
+  <script src="cart.js?v=20261206x"></script>
+  <script src="script.js?v=20261206x"></script>
+  <script src="coupon.js?v=20261206x"></script>
   <script>BA_COUPON.init({ auto: true });</script>
+  <script src="christmas.js?v=20261206x"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
