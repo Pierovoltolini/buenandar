@@ -57,39 +57,15 @@
     snow(c, window.innerWidth < 700 ? 35 : 70, 'rgba(170,200,220,.75)');
   }
 
-  /* ── Intro ────────────────────────────────────────────────── */
+  /* ── Intro con video (1 vez por sesión) ──────────────────── */
   const intro = document.getElementById('xmasIntro');
   if (!intro || document.documentElement.classList.contains('xmas-intro-seen')) return;
 
   document.documentElement.classList.add('xmas-intro-on');
-  const title = intro.querySelector('.xmas-intro-title');
-  const sub = intro.querySelector('.xmas-intro-sub');
-  const STEP = reduce ? 0 : 55;  // ms entre letras
-  let i = 0;
-
-  // Partir el título en palabras y letras
-  const words = title.textContent.trim().split(/\s+/);
-  const colors = title.dataset.colors ? title.dataset.colors.split(',') : [];
-  title.textContent = '';
-  title.setAttribute('aria-label', words.join(' '));
-  words.forEach((word, wi) => {
-    const w = document.createElement('span');
-    w.className = 'w' + (colors[wi] ? ' ' + colors[wi] : '');
-    w.setAttribute('aria-hidden', 'true');
-    for (const ch of word) {
-      const l = document.createElement('span');
-      l.className = 'l';
-      l.textContent = ch;
-      l.style.animationDelay = (300 + i++ * STEP) + 'ms';
-      w.appendChild(l);
-    }
-    title.appendChild(w);
-  });
-
-  const lettersEnd = 300 + i * STEP + 750;
-  sub.style.animationDelay = lettersEnd + 'ms';
-
-  const stopSnow = reduce ? () => {} : snow(intro.querySelector('canvas'), 90);
+  const video = document.getElementById('xmasIntroVideo');
+  const vertical = window.innerHeight > window.innerWidth;
+  video.poster = video.dataset[vertical ? 'posterVertical' : 'posterHorizontal'];
+  video.src = video.dataset[vertical ? 'vertical' : 'horizontal'];
 
   let closed = false;
   function close() {
@@ -98,11 +74,19 @@
     try { sessionStorage.setItem('ba_xmas_intro', '1'); } catch (e) {}
     intro.classList.add('is-leaving');
     document.documentElement.classList.remove('xmas-intro-on');
-    setTimeout(() => { stopSnow(); intro.remove(); }, 950);
+    setTimeout(() => { video.pause(); intro.remove(); }, 950);
   }
-  intro.addEventListener('click', close);
+
+  video.addEventListener('ended', close);
+  video.addEventListener('error', close);
+  document.getElementById('xmasIntroEnter').addEventListener('click', close);
   document.addEventListener('keydown', function onKey(e) {
     if (e.key === 'Escape' || e.key === 'Enter') { close(); document.removeEventListener('keydown', onKey); }
   });
-  setTimeout(close, lettersEnd + 1500);
+
+  const p = video.play();
+  if (p && p.catch) p.catch(() => { /* autoplay bloqueado: queda el póster + botón */ });
+  // Seguridad: si el video no avanza (conexión lenta), entrar igual
+  setTimeout(() => { if (video.currentTime < 1) close(); }, 6000);
+  setTimeout(close, 16000);
 })();

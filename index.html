@@ -52,12 +52,11 @@
   <!-- ══════════════════════════════════════════════════════════
        INTRO NAVIDEÑA (letras cayendo) — christmas.js
   ══════════════════════════════════════════════════════════ -->
-  <div id="xmasIntro" role="dialog" aria-label="Aprovechá el último stock del año">
-    <canvas></canvas>
-    <div class="xmas-intro-tree">🎄</div>
-    <h2 class="xmas-intro-title" data-colors=",,red,gold,gold,,gold">Aprovechá el último stock del año</h2>
-    <div class="xmas-intro-sub">¡Feliz Navidad! · BuenAndar.uy</div>
-    <span class="xmas-intro-skip">Tocá para entrar</span>
+  <div id="xmasIntro" class="xmas-intro--video" role="dialog" aria-label="Aprovechá el último stock de fin de año">
+    <video id="xmasIntroVideo" muted playsinline autoplay preload="auto"
+           data-vertical="video/navidad-vertical.mp4" data-horizontal="video/navidad-horizontal.mp4"
+           data-poster-vertical="video/navidad-vertical.jpg" data-poster-horizontal="video/navidad-horizontal.jpg"></video>
+    <button type="button" class="xmas-intro-enter" id="xmasIntroEnter">Entrar a la tienda →</button>
   </div>
 
   <!-- ══════════════════════════════════════════════════════════
@@ -120,30 +119,11 @@
     <div class="quick-cats-inner">
       <a href="#oportunidades" class="quick-cat"><span>👟</span>Zapatillas en stock</a>
       <a href="#lentes" class="quick-cat"><span>🕶️</span>Lentes</a>
-      <a href="#ropa" class="quick-cat"><span>👕</span>Ropa</a>
       <a href="#products" class="quick-cat"><span>📦</span>Por encargue</a>
       <button type="button" class="quick-cat quick-cat--gift" onclick="BA_COUPON.open('chips')"><span>🎅</span>$300 de regalo</button>
     </div>
   </nav>
 
-  <!-- ══════════════════════════════════════════════════════════
-       NUEVO INGRESO — Adidas Adizero Dropset
-  ══════════════════════════════════════════════════════════ -->
-  <section class="new-arrival">
-    <div class="container">
-      <div class="new-arrival-topbar">
-        <h2 class="new-arrival-title">Nuevo ingreso: Adidas Adizero Dropset</h2>
-        <a href="https://wa.me/59894990760?text=Hola%2C%20quiero%20consultar%20por%20el%20modelo%20Adidas%20Adizero%20Dropset"
-           target="_blank" rel="noopener" class="btn-consultar-modelo">
-          Consultar por este modelo
-        </a>
-      </div>
-      <div class="new-arrival-banner-wrap">
-        <span class="new-arrival-flag">Nuevo ingreso disponible<br>al mejor precio</span>
-        <img src="img/adizerodropsetbanner.png" alt="Adidas Adizero Dropset - modelos disponibles en Uruguay" class="new-arrival-img" loading="eager">
-      </div>
-    </div>
-  </section>
 
   <!-- ══════════════════════════════════════════════════════════
        HERO / CARRUSEL
@@ -303,7 +283,7 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
 
 
   <!-- ══════════════════════════════════════════════════════════
-       NUEVO INGRESO: ROPA DRY FIT + OPORTUNIDADES (calzado en stock)
+       LENTES + OPORTUNIDADES (calzado en stock)
        Los productos salen de products.js (campo "section")
   ══════════════════════════════════════════════════════════ -->
   <section id="oportunidades" class="special-section">
@@ -319,17 +299,6 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
         <div class="products-carousel" id="lentesCarousel"></div>
       </div>
 
-      <div class="special-block" id="ropa">
-        <div class="section-header">
-          <div>
-            <div class="special-eyebrow">Nuevo ingreso en stock</div>
-            <h2 class="section-title">Ropa Dry Fit<br>deportiva</h2>
-            <p class="section-sub">Shorts y remeras para entrenar · Entrega inmediata · Envíos a todo el país</p>
-          </div>
-        </div>
-        <div class="products-carousel" id="ropaCarousel"></div>
-      </div>
-
       <div class="special-block">
         <div class="section-header">
           <div>
@@ -339,6 +308,26 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
           </div>
         </div>
         <div class="products-carousel" id="oportunidadesCarousel"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       NUEVO INGRESO — Adidas Adizero Dropset
+  ══════════════════════════════════════════════════════════ -->
+  <section class="new-arrival">
+    <div class="container">
+      <div class="new-arrival-topbar">
+        <h2 class="new-arrival-title">Nuevo ingreso: Adidas Adizero Dropset</h2>
+        <a href="https://wa.me/59894990760?text=Hola%2C%20quiero%20consultar%20por%20el%20modelo%20Adidas%20Adizero%20Dropset"
+           target="_blank" rel="noopener" class="btn-consultar-modelo">
+          Consultar por este modelo
+        </a>
+      </div>
+      <div class="new-arrival-banner-wrap">
+        <span class="new-arrival-flag">Nuevo ingreso disponible<br>al mejor precio</span>
+        <img src="img/adizerodropsetbanner.png" alt="Adidas Adizero Dropset - modelos disponibles en Uruguay" class="new-arrival-img" loading="lazy">
       </div>
     </div>
   </section>
