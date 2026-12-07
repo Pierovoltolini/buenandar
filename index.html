@@ -12,7 +12,7 @@
 
   <meta name="author" content="BuenAndar.uy">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#c8f000">
+  <meta name="theme-color" content="#c8102e">
 
   <link rel="canonical" href="https://buenandar.uy">
 
@@ -25,7 +25,9 @@
 
   <meta property="og:site_name" content="BuenAndar.uy">
 
-  <link rel="stylesheet" href="style.css?v=20261117a">
+  <link rel="stylesheet" href="style.css?v=20261206x">
+  <link rel="stylesheet" href="christmas.css?v=20261206y">
+  <script>try{if(sessionStorage.getItem('ba_xmas_intro'))document.documentElement.classList.add('xmas-intro-seen');}catch(e){}</script>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -46,6 +48,16 @@
   <!-- End Meta Pixel Code -->
 </head>
 <body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       INTRO NAVIDEÑA (letras cayendo) — christmas.js
+  ══════════════════════════════════════════════════════════ -->
+  <div id="xmasIntro" class="xmas-intro--video" role="dialog" aria-label="Aprovechá el último stock de fin de año">
+    <video id="xmasIntroVideo" muted playsinline autoplay preload="auto"
+           data-vertical="video/navidad-vertical.mp4" data-horizontal="video/navidad-horizontal.mp4"
+           data-poster-vertical="video/navidad-vertical.jpg" data-poster-horizontal="video/navidad-horizontal.jpg"></video>
+    <button type="button" class="xmas-intro-enter" id="xmasIntroEnter">Entrar a la tienda →</button>
+  </div>
 
   <!-- ══════════════════════════════════════════════════════════
        HEADER
@@ -107,30 +119,11 @@
     <div class="quick-cats-inner">
       <a href="#oportunidades" class="quick-cat"><span>👟</span>Zapatillas en stock</a>
       <a href="#lentes" class="quick-cat"><span>🕶️</span>Lentes</a>
-      <a href="#ropa" class="quick-cat"><span>👕</span>Ropa</a>
       <a href="#products" class="quick-cat"><span>📦</span>Por encargue</a>
-      <button type="button" class="quick-cat quick-cat--gift" onclick="BA_COUPON.open('chips')"><span>🎁</span>$300 de regalo</button>
+      <button type="button" class="quick-cat quick-cat--gift" onclick="BA_COUPON.open('chips')"><span>🎅</span>$300 de regalo</button>
     </div>
   </nav>
 
-  <!-- ══════════════════════════════════════════════════════════
-       NUEVO INGRESO — Adidas Adizero Dropset
-  ══════════════════════════════════════════════════════════ -->
-  <section class="new-arrival">
-    <div class="container">
-      <div class="new-arrival-topbar">
-        <h2 class="new-arrival-title">Nuevo ingreso: Adidas Adizero Dropset</h2>
-        <a href="https://wa.me/59894990760?text=Hola%2C%20quiero%20consultar%20por%20el%20modelo%20Adidas%20Adizero%20Dropset"
-           target="_blank" rel="noopener" class="btn-consultar-modelo">
-          Consultar por este modelo
-        </a>
-      </div>
-      <div class="new-arrival-banner-wrap">
-        <span class="new-arrival-flag">Nuevo ingreso disponible<br>al mejor precio</span>
-        <img src="img/adizerodropsetbanner.png" alt="Adidas Adizero Dropset - modelos disponibles en Uruguay" class="new-arrival-img" loading="eager">
-      </div>
-    </div>
-  </section>
 
   <!-- ══════════════════════════════════════════════════════════
        HERO / CARRUSEL
@@ -160,7 +153,7 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
 
     <!-- Tagline debajo del carrusel -->
     <div class="hero-tagline">
-      <span>Importamos los últimos modelos a la moda</span>
+      <span>🎄 Aprovechá el último stock del año · Regalá BuenAndar esta Navidad 🎁</span>
     </div>
   </section>
 
@@ -290,7 +283,7 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
 
 
   <!-- ══════════════════════════════════════════════════════════
-       NUEVO INGRESO: ROPA DRY FIT + OPORTUNIDADES (calzado en stock)
+       LENTES + OPORTUNIDADES (calzado en stock)
        Los productos salen de products.js (campo "section")
   ══════════════════════════════════════════════════════════ -->
   <section id="oportunidades" class="special-section">
@@ -306,17 +299,6 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
         <div class="products-carousel" id="lentesCarousel"></div>
       </div>
 
-      <div class="special-block" id="ropa">
-        <div class="section-header">
-          <div>
-            <div class="special-eyebrow">Nuevo ingreso en stock</div>
-            <h2 class="section-title">Ropa Dry Fit<br>deportiva</h2>
-            <p class="section-sub">Shorts y remeras para entrenar · Entrega inmediata · Envíos a todo el país</p>
-          </div>
-        </div>
-        <div class="products-carousel" id="ropaCarousel"></div>
-      </div>
-
       <div class="special-block">
         <div class="section-header">
           <div>
@@ -326,6 +308,26 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
           </div>
         </div>
         <div class="products-carousel" id="oportunidadesCarousel"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════════
+       NUEVO INGRESO — Adidas Adizero Dropset
+  ══════════════════════════════════════════════════════════ -->
+  <section class="new-arrival">
+    <div class="container">
+      <div class="new-arrival-topbar">
+        <h2 class="new-arrival-title">Nuevo ingreso: Adidas Adizero Dropset</h2>
+        <a href="https://wa.me/59894990760?text=Hola%2C%20quiero%20consultar%20por%20el%20modelo%20Adidas%20Adizero%20Dropset"
+           target="_blank" rel="noopener" class="btn-consultar-modelo">
+          Consultar por este modelo
+        </a>
+      </div>
+      <div class="new-arrival-banner-wrap">
+        <span class="new-arrival-flag">Nuevo ingreso disponible<br>al mejor precio</span>
+        <img src="img/adizerodropsetbanner.png" alt="Adidas Adizero Dropset - modelos disponibles en Uruguay" class="new-arrival-img" loading="lazy">
       </div>
     </div>
   </section>
@@ -657,7 +659,7 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
         </nav>
       </div>
       <div class="footer-bottom">
-        <span class="footer-copy">© 2026 BuenAndar.uy · Todos los derechos reservados</span>
+        <span class="footer-copy">🎄 Felices fiestas · © 2026 BuenAndar.uy · Todos los derechos reservados</span>
         <div class="footer-pills">
           <span class="footer-pill">Envíos UY</span>
           <span class="footer-pill">Stock & Encargue</span>
@@ -689,11 +691,12 @@ Zapatillas deportivas y championes en Uruguay | Running, Nike, Adidas, New Balan
   <!-- ══════════════════════════════════════════════════════════
        SCRIPTS
   ══════════════════════════════════════════════════════════ -->
-  <script src="products.js?v=20261117a"></script>
-  <script src="cart.js?v=20261117a"></script>
-  <script src="script.js?v=20261117a"></script>
-  <script src="coupon.js?v=20261117a"></script>
+  <script src="products.js?v=20261206x"></script>
+  <script src="cart.js?v=20261206x"></script>
+  <script src="script.js?v=20261206x"></script>
+  <script src="coupon.js?v=20261206x"></script>
   <script>BA_COUPON.init({ auto: true });</script>
+  <script src="christmas.js?v=20261206x"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
