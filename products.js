@@ -691,6 +691,32 @@ const products = [
 
   // ── EN STOCK · ZAPATILLAS (inventario BuenAndar, nov 2026) ──
   {
+    id: 107,
+    section: "oportunidades",
+    slug: "adidas-adizero-pro-4-negro-blanco",
+    name: "Adidas Adizero Adios Pro 4 Negro / Blanco",
+    brand: "Adidas",
+    category: "running",
+    price: 5550,
+    transferPrice: 5300,
+    compareAtPrice: null,
+    images: ["https://lh3.googleusercontent.com/d/1aN97bN7hM7LF4zqlYoQ3AclqJD3VNdSi"],
+    sizes: [
+      { size: "41", stock: 1 },
+      { size: "42", stock: 1 },
+      { size: "43", stock: 1 },
+      { size: "44", stock: 1 },
+      { size: "45", stock: 1 }
+    ],
+    description: "Adidas Adizero Adios Pro 4, zapatilla de competición con placa de carbono.",
+    features: ["Entrega inmediata", "Competición", "Alta respuesta"],
+    purchaseType: "stock",
+    estimatedDelivery: null,
+    badge: "Llegaron pocas unidades!",
+    featured: true,
+    active: true
+  },
+  {
     id: 101,
     section: "oportunidades",
     slug: "adidas-evo-sl-black-silver",
@@ -716,7 +742,7 @@ const products = [
     estimatedDelivery: null,
     badge: null,
     featured: true,
-    active: true
+    active: false
   },
   {
     id: 102,
@@ -740,7 +766,7 @@ const products = [
     estimatedDelivery: null,
     badge: null,
     featured: true,
-    active: true
+    active: false
   },
   {
     id: 103,
@@ -779,10 +805,7 @@ const products = [
     transferPrice: 4600,
     compareAtPrice: null,
     images: ["https://lh3.googleusercontent.com/d/1osYVCrllVhEFDZZR78UhRRm4YStbtmn5"],
-    sizes: [
-      { size: "39", stock: 1 },
-      { size: "40", stock: 1 }
-    ],
+    sizes: [{ size: "40", stock: 1 }],
     description: "New Balance FuelCell, amortiguación con mucho rebote para correr y uso diario.",
     features: ["Entrega inmediata", "Running", "Uso diario"],
     purchaseType: "stock",
@@ -809,7 +832,7 @@ const products = [
     estimatedDelivery: null,
     badge: null,
     featured: true,
-    active: true
+    active: false
   },
   {
     id: 106,
