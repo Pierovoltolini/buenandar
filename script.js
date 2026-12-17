@@ -159,6 +159,32 @@ function updateFilterTabsUI() {
 }
 
 // ── Bloque de precios: normal (Mercado Pago) + transferencia ──
+// ── Bloque de oferta para productos en stock (tarjetas) ──
+function buildDealBlock(p) {
+  const t = getTransferPrice(p);
+  const ref = (typeof p.compareAtPrice === "number" && p.compareAtPrice > t) ? p.compareAtPrice : null;
+  const pct = getTransferDiscountPct(p);
+  return `
+    <div class="deal">
+      <div class="deal-row">
+        ${ref ? `<span class="deal-old">${formatUYU(ref)}</span>` : ""}
+        <span class="deal-now">${formatUYU(t)}</span>
+        ${!ref && pct >= 5 ? `<span class="deal-pill">-${pct}% transf.</span>` : ""}
+      </div>
+      <div class="deal-sub">${t < p.price
+        ? `por transferencia · <b>${formatUYU(p.price)}</b> en 12 cuotas con Mercado Pago`
+        : `transferencia o hasta 12 cuotas con Mercado Pago`}</div>
+    </div>`;
+}
+
+function getDealOffPct(p) {
+  const t = getTransferPrice(p);
+  if (typeof p.compareAtPrice === "number" && p.compareAtPrice > t) {
+    return Math.round((p.compareAtPrice - t) / p.compareAtPrice * 100);
+  }
+  return 0;
+}
+
 function buildPriceBlock(p, variant) {
   const transfer = getTransferPrice(p);
   const pct = getTransferDiscountPct(p);
@@ -220,17 +246,19 @@ function buildProductCard(p) {
   card.innerHTML = `
     <div class="product-img-wrap">
       <img src="${p.images[0]}" alt="${p.name}" loading="lazy">
-      ${p.badge ? `<span class="product-badge">${p.badge}</span>` : ""}
+      ${p.badge ? `<span class="product-badge${isStock ? " product-badge--deal" : ""}">${p.badge}</span>` : ""}
       ${isStock ? `<span class="product-stock-badge is-stock">${stockLabel}</span>` : ""}
+      ${isStock && getDealOffPct(p) > 0 ? `<span class="deal-off">-${getDealOffPct(p)}%</span>` : ""}
     </div>
 
     <div class="product-info">
       <div class="product-brand">${p.brand}</div>
       <div class="product-name">${p.name}</div>
 
-      ${buildPriceBlock(p, "card")}
+      ${isStock ? buildDealBlock(p) : buildPriceBlock(p, "card")}
 
-      ${lowStock ? `<div class="product-low-stock">${totalStock === 1 ? "Última unidad" : `Últimas ${totalStock} unidades`}</div>` : ""}
+      ${isStock && totalStock > 0 ? `<div class="deal-urgency"><span>🔥 ${totalStock === 1 ? "Última unidad" : `Quedan solo ${totalStock} ${p.section === "lentes" ? "unidades" : "pares"}`}</span><span class="deal-ship">⚡ Envío en 24 hs</span></div>`
+        : (lowStock ? `<div class="product-low-stock">${totalStock === 1 ? "Última unidad" : `Últimas ${totalStock} unidades`}</div>` : "")}
 
       <div class="product-sizes">
         ${sizeList.map(s => `<span class="size-pill${!isSizeAvailable(p, s.size) ? " is-sold-out" : ""}">${s.size}</span>`).join("")}

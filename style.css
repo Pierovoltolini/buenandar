@@ -2977,3 +2977,22 @@ body:has(.coupon-bar) :is(#oportunidades, #lentes, #ropa, #products, #encargues,
 
 /* Etiqueta de última unidad más visible */
 .product-low-stock { color: #d93025; font-weight: 800; }
+
+/* ── Tarjetas de oferta (productos en stock) ─────────────────── */
+.deal { margin: 6px 0 10px; }
+.deal-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; line-height: 1; }
+.deal-old { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; color: #8a8a8a; text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: #d7192d; }
+.deal-now { font-family: var(--font-display); font-size: 1.9rem; font-weight: 900; letter-spacing: -0.01em; color: #d7192d; }
+.deal-pill { font-family: var(--font-display); font-size: 0.72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; background: #d7192d; color: #fff; padding: 3px 7px; border-radius: 3px; align-self: center; }
+.deal-sub { margin-top: 5px; font-size: 0.72rem; line-height: 1.35; color: var(--gray-600); }
+.deal-sub b { color: var(--black); font-weight: 700; }
+.deal-urgency { display: flex; flex-direction: column; gap: 3px; margin: 0 0 10px; padding: 7px 9px; background: #fff1f1; border: 1px solid #ffd0d0; border-radius: 6px; font-family: var(--font-display); font-size: 0.82rem; font-weight: 800; letter-spacing: .02em; color: #c0101f; }
+.deal-urgency .deal-ship { color: var(--black); font-weight: 700; font-size: 0.76rem; }
+.deal-off { position: absolute; top: 10px; left: 10px; z-index: 2; background: #d7192d; color: #fff; font-family: var(--font-display); font-weight: 900; font-size: 1rem; padding: 5px 10px; border-radius: 4px; box-shadow: 0 2px 8px rgba(215,25,45,.35); }
+.product-img-wrap .product-badge--deal { top: auto; bottom: 10px; left: 10px; right: auto; max-width: calc(100% - 20px); background: #d7192d; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 600px) {
+  .deal-now { font-size: 1.6rem; }
+  .deal-old { font-size: 0.95rem; }
+  .deal-off { font-size: 0.85rem; padding: 4px 8px; }
+  .products-carousel .product-badge--deal { font-size: 0.55rem; padding: 4px 7px; }
+}
