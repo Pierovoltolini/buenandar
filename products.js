@@ -996,7 +996,7 @@ const products = [
     images: ["https://lh3.googleusercontent.com/d/1QIFA31Ra7FjB2W7jkoL04PkcEWRjubpn"],
     sizes: [
       { size: "41", stock: 1 },
-      { size: "42", stock: 3 }
+      { size: "42", stock: 1 }
     ],
     description: "Adidas Adizero Dropset, estable y cómoda para entrenar todos los días.",
     features: ["Entrega inmediata", "Entrenamiento", "Comodidad"],
@@ -1096,8 +1096,8 @@ const products = [
       "https://lh3.googleusercontent.com/d/1YR8Me6yHZMaolEflmPPw_9vph84gJEOQ"
     ],
     sizes: [
-      { size: "44,5", stock: 3 },
-      { size: "45", stock: 2 }
+      { size: "44,5", stock: 1 },
+      { size: "45", stock: 1 }
     ],
     description: "Adidas Adizero Adios Pro 4, zapatilla de competición de alto rendimiento.",
     features: ["Entrega inmediata", "Competición", "Alta respuesta"],
