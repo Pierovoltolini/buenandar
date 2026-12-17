@@ -821,7 +821,7 @@ const products = [
     images: ["https://lh3.googleusercontent.com/d/1TSgC_QzDRf6XWLwkB1f154l8r7BuMqje"],
     sizes: [
       { size: "40", stock: 1 },
-      { size: "41", stock: 1 },
+      { size: "41", stock: 0 },
       { size: "43", stock: 1 }
     ],
     description: "Nike Alphafly 3, zapatilla de competición con placa de carbono y amortiguación ZoomX.",
