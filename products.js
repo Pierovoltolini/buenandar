@@ -972,7 +972,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: true,
     active: true
   },
@@ -992,7 +992,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: true,
     active: true
   },
@@ -1012,7 +1012,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: true,
     active: true
   },
@@ -1032,7 +1032,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: true,
     active: true
   },
@@ -1052,7 +1052,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1072,7 +1072,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1092,7 +1092,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1112,7 +1112,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1132,7 +1132,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1152,7 +1152,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1172,7 +1172,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1192,7 +1192,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1212,7 +1212,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1232,7 +1232,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1252,7 +1252,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
@@ -1272,7 +1272,7 @@ const products = [
     features: ["Entrega inmediata", "UV400", "Deportivos"],
     purchaseType: "stock",
     estimatedDelivery: null,
-    badge: "Antes $2.100 · ahora $1.900",
+    badge: "15% OFF · antes $2.300",
     featured: false,
     active: true
   },
