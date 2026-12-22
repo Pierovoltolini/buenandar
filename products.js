@@ -691,6 +691,28 @@ const products = [
 
   // ── EN STOCK · ZAPATILLAS (inventario BuenAndar, nov 2026) ──
   {
+    id: 121,
+    section: "oportunidades",
+    slug: "adidas-adizero-pro-4-rojas",
+    name: "Adidas Adizero Adios Pro 4 Rojas",
+    brand: "Adidas",
+    category: "running",
+    price: 5550,
+    transferPrice: 5300,
+    compareAtPrice: null,
+    images: ["img/adidasadiorrojas1.webp", "img/adidasadiorrojas2.webp"],
+    sizes: [
+      { size: "41", stock: 1 }
+    ],
+    description: "Adidas Adizero Adios Pro 4 roja con tiras negras, zapatilla de competición con placa de carbono.",
+    features: ["Entrega inmediata", "Competición", "Placa de carbono"],
+    purchaseType: "stock",
+    estimatedDelivery: null,
+    badge: "Nuevo ingreso",
+    featured: true,
+    active: true
+  },
+  {
     id: 108,
     section: "oportunidades",
     slug: "adidas-adizero-pro-4-amarillas",
