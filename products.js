@@ -784,7 +784,7 @@ const products = [
     estimatedDelivery: null,
     badge: "Nuevo ingreso",
     featured: true,
-    active: true
+    active: false
   },
   {
     id: 110,
