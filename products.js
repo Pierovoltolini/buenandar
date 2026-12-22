@@ -702,7 +702,9 @@ const products = [
     compareAtPrice: null,
     images: ["img/adidasadiorrojas1.webp", "img/adidasadiorrojas2.webp"],
     sizes: [
-      { size: "41", stock: 1 }
+      { size: "41", stock: 1 },
+      { size: "42", stock: 1 },
+      { size: "43", stock: 1 }
     ],
     description: "Adidas Adizero Adios Pro 4 roja con tiras negras, zapatilla de competición con placa de carbono.",
     features: ["Entrega inmediata", "Competición", "Placa de carbono"],
