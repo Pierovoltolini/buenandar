@@ -691,6 +691,31 @@ const products = [
 
   // ── EN STOCK · ZAPATILLAS (inventario BuenAndar, nov 2026) ──
   {
+    id: 122,
+    section: "oportunidades",
+    slug: "adidas-adizero-adios-pro-evo-1-blanco-negro",
+    name: "Adidas Adizero Adios Pro Evo 1 Blanco / Negro",
+    brand: "Adidas",
+    category: "running",
+    price: 5500,
+    transferPrice: 4900,
+    compareAtPrice: null,
+    images: ["img/adidas-adios-pro-evo-1-blanco-negro.webp"],
+    sizes: [
+      { size: "41", stock: 1 },
+      { size: "42", stock: 1 },
+      { size: "43", stock: 1 },
+      { size: "44", stock: 1 }
+    ],
+    description: "Adidas Adizero Adios Pro Evo 1, la zapatilla de competición más liviana de Adidas, con espuma Lightstrike Pro Evo.",
+    features: ["Entrega inmediata", "Competición", "Ultraliviana"],
+    purchaseType: "stock",
+    estimatedDelivery: null,
+    badge: "Nuevo ingreso",
+    featured: true,
+    active: true
+  },
+  {
     id: 121,
     section: "oportunidades",
     slug: "adidas-adizero-pro-4-rojas",
